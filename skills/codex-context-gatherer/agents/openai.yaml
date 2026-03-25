@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Context Gatherer"
+  short_description: "Find code patterns, files, and docs fast"
+  default_prompt: "Use $codex-context-gatherer to collect the code, tests, and documentation relevant to this ticket."

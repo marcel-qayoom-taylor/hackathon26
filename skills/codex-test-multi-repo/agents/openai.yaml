@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Test Multi Repo"
+  short_description: "Validate multi-repo changes end to end"
+  default_prompt: "Use $codex-test-multi-repo to validate this cross-repo change and confirm the integrated flow works."

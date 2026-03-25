@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Implement Code"
+  short_description: "Implement the plan with repo best practices"
+  default_prompt: "Use $codex-implement-code to implement this approved plan incrementally and safely."

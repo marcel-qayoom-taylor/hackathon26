@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Test Isolated Change"
+  short_description: "Run the smallest useful tests while editing"
+  default_prompt: "Use $codex-test-isolated-change to choose and run the smallest useful validation for this in-progress change."

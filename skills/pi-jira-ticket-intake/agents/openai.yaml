@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pi Jira Ticket Intake"
+  short_description: "Normalize Jira tickets into build briefs"
+  default_prompt: "Use $pi-jira-ticket-intake to turn this Jira issue into a structured implementation brief."

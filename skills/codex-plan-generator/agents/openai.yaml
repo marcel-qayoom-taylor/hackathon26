@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Plan Generator"
+  short_description: "Turn ticket context into an execution plan"
+  default_prompt: "Use $codex-plan-generator to produce a concrete implementation plan for this ticket."

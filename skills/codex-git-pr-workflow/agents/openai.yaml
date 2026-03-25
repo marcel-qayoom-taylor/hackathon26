@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Git PR Workflow"
+  short_description: "Handle commit, push, and PR creation"
+  default_prompt: "Use $codex-git-pr-workflow to safely commit, push, and open a pull request for the finished change."

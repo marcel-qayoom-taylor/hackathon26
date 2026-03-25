@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Test Whole Repo"
+  short_description: "Run final lint, build, tests, and E2E"
+  default_prompt: "Use $codex-test-whole-repo to run the repo's final validation suite and capture evidence when needed."

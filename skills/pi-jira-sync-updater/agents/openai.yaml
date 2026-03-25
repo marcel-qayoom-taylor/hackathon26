@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pi Jira Sync Updater"
+  short_description: "Post progress and PR status back to Jira"
+  default_prompt: "Use $pi-jira-sync-updater to update Jira with progress, blockers, and PR links for this work."

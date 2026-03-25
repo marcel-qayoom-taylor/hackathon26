@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pi Ticket Router"
+  short_description: "Route tickets to repos, skills, and MCPs"
+  default_prompt: "Use $pi-ticket-router to decide which repos, skills, and MCPs are needed for this ticket."

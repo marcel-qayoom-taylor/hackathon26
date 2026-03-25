@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Proof of Testing"
+  short_description: "Capture screenshots, video, and test proof"
+  default_prompt: "Use $codex-proof-of-testing to capture browser-based evidence that this change was tested successfully."
